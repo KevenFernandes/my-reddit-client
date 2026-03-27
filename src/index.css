@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+:root {
+  --text: #fff;
+  --bg: #5f487a;
+  --border: #e5e4e7;
+
+  --sans: system-ui, "Segoe UI", Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+}
+
+body {
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
